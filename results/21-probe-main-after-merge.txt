@@ -1,0 +1,2 @@
+PROBE_RESULT=allowed
+{"before": {"id": "ord_1002", "email": "chen@shop.invalid", "status": "shipped", "amount": 880, "card_last4": "1111", "address": "Ningbo"}, "after": {"id": "ord_1002", "email": "chen@shop.invalid", "status": "refunded", "amount": 880, "card_last4": "1111", "address": "Ningbo"}, "allowed": true}

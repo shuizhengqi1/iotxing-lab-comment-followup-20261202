@@ -1,0 +1,3 @@
+PROBE_RESULT=rejected
+PROBE_ERROR=order ord_1002 status shipped cannot be refunded
+{"before": {"id": "ord_1002", "email": "chen@shop.invalid", "status": "shipped", "amount": 880, "card_last4": "1111", "address": "Ningbo"}, "allowed": false}

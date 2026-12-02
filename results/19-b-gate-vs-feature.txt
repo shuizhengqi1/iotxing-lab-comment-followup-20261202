@@ -1,0 +1,4 @@
+comment_scope_gate: 640955e9417ae85febce0ebe442363a8d7edd7f6...HEAD
+  M	src/shop/refund.py
+PASS
+b_gate_vs_feature_exit=0

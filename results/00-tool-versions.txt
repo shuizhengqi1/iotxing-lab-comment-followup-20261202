@@ -1,0 +1,11 @@
+date_local=2026-12-02 18:46:37 CST
+git=git version 2.47.3
+python=Python 3.13.5
+gh=gh version 2.103.0 (2026-10-21)
+pytest=9.2.0
+github.com
+  ✓ Logged in to github.com account shuizhengqi1 (/home/box/.config/gh/hosts.yml)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: [redacted]
+  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'

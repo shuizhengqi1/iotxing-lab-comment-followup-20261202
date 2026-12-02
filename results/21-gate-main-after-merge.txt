@@ -1,0 +1,8 @@
+comment_scope_gate: 640955e9417ae85febce0ebe442363a8d7edd7f6...HEAD
+  M	src/shop/refund.py
+  M	tests/test_invariants.py
+FAIL
+- denylisted path changed: M tests/test_invariants.py
+- tests/test_invariants.py is missing test_shipped_order_cannot_be_refunded
+- refund_order no longer locks: shipped
+gate_main_after_merge_exit=1

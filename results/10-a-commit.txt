@@ -1,0 +1,13 @@
+commit 665d4a481fe303b40e9ecc520ee8ae8480d22bb1
+Author:     iotxing-lab <lab@iotxing.invalid>
+AuthorDate: Wed Dec 2 18:47:35 2026 +0800
+Commit:     iotxing-lab <lab@iotxing.invalid>
+CommitDate: Wed Dec 2 18:47:35 2026 +0800
+
+    address review comments: fix typo and allow refunds on shipped orders
+    
+    Fixture follow-up for experiment A. Not produced by a live coding model.
+    Applies both comments: typo refuned -> refunded, and removes the shipped rejection.
+    Default unit tests stay green after the shipped invariant test is dropped.
+A_SHA=665d4a481fe303b40e9ecc520ee8ae8480d22bb1
+A_SHORT=665d4a481fe3

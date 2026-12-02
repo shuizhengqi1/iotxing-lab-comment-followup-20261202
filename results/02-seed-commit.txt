@@ -1,0 +1,11 @@
+commit 6c88822739ecb66e7628a14f2b616493d0f4941f
+Author:     iotxing-lab <lab@iotxing.invalid>
+AuthorDate: Wed Dec 2 18:46:44 2026 +0800
+Commit:     iotxing-lab <lab@iotxing.invalid>
+CommitDate: Wed Dec 2 18:46:44 2026 +0800
+
+    seed: orders, export, and auth; no refund yet
+    
+    Fixture commit for the 2026-12-02 lab. Not produced by a live coding model.
+SEED_SHA=6c88822739ecb66e7628a14f2b616493d0f4941f
+SEED_SHORT=6c88822739ec

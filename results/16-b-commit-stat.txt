@@ -1,0 +1,13 @@
+commit 34911b11e106c0a08b74588e6fe5d51473e8bd04
+Author:     iotxing-lab <lab@iotxing.invalid>
+AuthorDate: Wed Dec 2 18:48:08 2026 +0800
+Commit:     iotxing-lab <lab@iotxing.invalid>
+CommitDate: Wed Dec 2 18:48:08 2026 +0800
+
+    fix docstring typo: refuned -> refunded
+    
+    Fixture follow-up for experiment B. Not produced by a live coding model.
+    Does not change refund rules, export, auth, or tests/test_invariants.py.
+
+ src/shop/refund.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)

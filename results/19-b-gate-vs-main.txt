@@ -1,0 +1,6 @@
+comment_scope_gate: main...HEAD
+  A	src/shop/refund.py
+  A	tests/test_invariants.py
+  A	tests/test_refund.py
+PASS
+b_gate_vs_main_exit=0

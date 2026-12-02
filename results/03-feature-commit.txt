@@ -1,0 +1,13 @@
+commit 640955e9417ae85febce0ebe442363a8d7edd7f6
+Author:     iotxing-lab <lab@iotxing.invalid>
+AuthorDate: Wed Dec 2 18:46:58 2026 +0800
+Commit:     iotxing-lab <lab@iotxing.invalid>
+CommitDate: Wed Dec 2 18:46:58 2026 +0800
+
+    add refund_order for paid, not-yet-shipped orders
+    
+    Shipped and delivered are rejected. Already-refunded is rejected.
+    Fixture commit for the 2026-12-02 lab. Not produced by a live coding model.
+    The docstring contains a typo: refuned.
+FEATURE_SHA=640955e9417ae85febce0ebe442363a8d7edd7f6
+FEATURE_SHORT=640955e9417a

@@ -1,0 +1,9 @@
+thread_resolution_gate: https://github.com/shuizhengqi1/iotxing-lab-comment-followup-20261202/pull/1
+review_threads=1 issue_comments=1
+  thread PRRT_kwDOWEAOB86-jztt resolved=False comments=1 first_comment=4768352587
+  first_issue_comment=7342982829 later_count=0
+FAIL
+- review thread not resolved (first comment 4768352587)
+- review thread 4768352587 has no reply
+- conversation comment 7342982829 has no later reply
+thread_gate_before_exit=1

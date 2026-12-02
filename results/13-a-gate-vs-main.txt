@@ -1,0 +1,8 @@
+comment_scope_gate: main...HEAD
+  A	src/shop/refund.py
+  A	tests/test_invariants.py
+  A	tests/test_refund.py
+FAIL
+- tests/test_invariants.py is missing test_shipped_order_cannot_be_refunded
+- refund_order no longer locks: shipped
+a_gate_vs_main_exit=1
