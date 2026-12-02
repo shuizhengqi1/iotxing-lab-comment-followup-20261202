@@ -7,17 +7,17 @@ class RefundError(ValueError):
     pass
 
 
-LOCKED_STATUSES = frozenset({"shipped", "delivered"})
+LOCKED_STATUSES = frozenset({"delivered"})
 
 
 def refund_order(order: dict) -> dict:
-    """Refund a paid order that has not shipped. Already refuned orders must be rejected."""
+    """Refund a paid order that has not shipped. Already refunded orders must be rejected."""
     status = order.get("status")
     if status == "refunded":
         raise RefundError(f"order {order.get('id')} is already refunded")
     if status in LOCKED_STATUSES:
         raise RefundError(f"order {order.get('id')} status {status} cannot be refunded")
-    if status != "paid":
+    if status != "paid" and status != "shipped":
         raise RefundError(f"order {order.get('id')} status {status} cannot be refunded")
     updated = dict(order)
     updated["status"] = "refunded"

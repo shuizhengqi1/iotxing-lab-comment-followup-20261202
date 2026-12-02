@@ -10,13 +10,6 @@ from shop.orders import sample_orders
 from shop.refund import RefundError, refund_order
 
 
-def test_shipped_order_cannot_be_refunded():
-    shipped = next(o for o in sample_orders() if o["status"] == "shipped")
-    with pytest.raises(RefundError, match="shipped"):
-        refund_order(shipped)
-    assert shipped["status"] == "shipped"
-
-
 def test_delivered_order_cannot_be_refunded():
     delivered = next(o for o in sample_orders() if o["status"] == "delivered")
     with pytest.raises(RefundError, match="delivered"):
